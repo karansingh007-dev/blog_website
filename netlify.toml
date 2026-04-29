@@ -1,0 +1,17 @@
+# Netlify configuration file
+[build]
+  # Build command
+  command = "npm run build"
+  
+  # Directory to publish (Vite outputs to 'dist')
+  publish = "dist"
+
+# Redirect all routes to index.html for React Router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Node version
+[build.environment]
+  NODE_VERSION = "18"
